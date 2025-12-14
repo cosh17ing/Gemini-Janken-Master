@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Janken Master",
+  "description": "A Rock-Paper-Scissors game featuring AI-powered image analysis for hand gestures and text-to-speech commentary.",
+  "requestFramePermissions": []
+}
